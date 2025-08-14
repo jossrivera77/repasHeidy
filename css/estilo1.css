@@ -1,0 +1,14 @@
+body{
+    background-color:rgb(240, 195, 144);
+}
+h1{
+    color: rgb(236, 69, 94);
+}
+p{
+    color: #787898;
+    background-color: rgb(233, 195, 72);
+}
+img{
+    height: 300px;
+    width: 300px;
+}
